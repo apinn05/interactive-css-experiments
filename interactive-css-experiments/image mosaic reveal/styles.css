@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.mosaic-wrap {
+    width: 300px;
+    height: 300px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    background-size: cover;
+}
+
+.satu {
+    background: url(junkyu.jpg);
+    background-size: cover;
+}
+
+.dua {
+    background: url(dua.jpg);
+    background-size: cover;
+}
+
+.tiga {
+    background: url(tiga.jpg);
+    background-size: cover;
+}
+
+.tile {
+    width: 33%;
+    height: 33%;
+    background: transparent;
+    transition: opacity 0.4s ease;
+    border: 1px solid #333;
+    box-sizing: border-box;
+    background: #222;
+}
+
+.mosaic-wrap:hover .tile {
+    opacity: 0.3;
+}
+
+.tile:nth-child(even) {
+    transition-delay: 0.1s;
+}
+.tile:nth-child(3n) {
+    transition-delay: 0.2s;
+}
+.tile:nth-child(5n) {
+    transition-delay: 0.3s;
+}

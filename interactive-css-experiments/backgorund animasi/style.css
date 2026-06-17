@@ -1,0 +1,82 @@
+* {
+    margin:  0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+div.bg {
+    height: 400px;
+    width: 600px;
+    position: relative;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    background-size: cover;
+    background-position: center;
+}
+
+.gunung {
+    animation: animasiGunung 10s ease-in-out infinite;
+}
+
+@keyframes animasiGunung {
+    0% {background: url(gunung1.jpg);
+        background-size: cover;
+        background-position: center;}
+    50% {background: url(gunung2.jpg);
+        background-size: cover;
+        background-position: center;}
+    70% {background: url(gunung3.jpg);
+        background-size: cover;
+        background-position: center;}
+    100% {background: url(gunung1.jpg);
+        background-size: cover;
+        background-position: center;}
+}
+
+.bunga {
+    animation: animasiBunga 10s ease-in-out infinite;
+}
+
+@keyframes animasiBunga {
+    0% {background: url(bunga1.jpg);
+        background-size: cover;
+        background-position: center;}
+    50% {background: url(bunga2.jpg);
+        background-size: cover;
+        background-position: center;}
+    70% {background: url(bunga3.jpg);
+        background-size: cover;
+        background-position: center;}
+    100% {background: url(bunga1.jpg);
+        background-size: cover;
+        background-position: center;}
+}
+
+.hewan {
+    animation: animasiHewan 10s ease-in-out infinite;
+}
+
+@keyframes animasiHewan {
+    0% {background: url(hewan1.jpg);
+        background-size: cover;
+        background-position: center;}
+    50% {background: url(hewan2.jpg);
+        background-size: cover;
+        background-position: center;}
+    70% {background: url(hewan3.jpg);
+        background-size: cover;
+        background-position: center;}
+    100% {background: url(hewan1.jpg);
+        background-size: cover;
+        background-position: center;}
+}

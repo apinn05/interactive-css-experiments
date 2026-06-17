@@ -1,0 +1,45 @@
+.container {
+    overflow: hidden;
+    width:500px;
+    height: 750px;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+img {
+    width:100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.container:hover img {
+    transform: scale(1.15);
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity:0;
+    backdrop-filter: blur(2px);
+    color:aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 20px;
+}
+.overlay:hover {
+    opacity: 1;
+}

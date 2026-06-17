@@ -1,0 +1,94 @@
+* {
+    margin : 0 ;
+    padding : 0 ;
+    box-sizing : border-box ;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.gallery {
+    width: 80%;
+    height: auto;
+}
+
+.container {
+    display : grid ;
+    height: 600px;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 200px 200px 200px;
+}
+
+.box {
+    border: 2px solid black;
+    background-color: lightblue;
+}
+
+.satu {
+    grid-column: 1;
+    grid-row: 1/3;
+    background-image: url(1.jpg);
+    object-fit: cover;
+}
+
+.dua {
+    grid-column: 2/4;
+    grid-row: 1;
+    background-image: url(2.jpg);
+    background-size: cover;
+    background-position: center center; 
+}
+
+.tiga {
+    grid-column: 4;
+    grid-row: 1;
+    background-image: url(3.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.empat {
+    grid-column: 2;
+    grid-row: 2;
+    background-image: url(4.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.lima {
+    grid-column: 3;
+    grid-row: 2;
+    background-image: url(5.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.enam {
+    grid-column: 1/3;
+    grid-row: 3;
+    background-image: url(6.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.tujuh {
+    grid-column: 3;
+    grid-row: 3;
+    background-image: url(7.jpg);
+    background-size: cover;
+    background-position: center right;
+}
+
+.delapan {
+    grid-column: 4;
+    grid-row: 2/4;
+    background-image: url(8.jpg);
+    background-size: cover;
+    background-position: center center;
+}

@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.card-list {
+    width: 30rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.item {
+    display: flex;
+    gap: 1rem;
+    width: fit-content;
+    animation: roll 10s linear infinite;
+}
+
+@keyframes roll {
+    0% {transform: translateX(0);}
+    100% {transform: translateX(-50%);}
+}
+
+.fade {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to right, #f0f0f0, rgba(240, 240, 240, 0) 10%, rgba(240, 240, 240, 0) 90%, #f0f0f0);
+}

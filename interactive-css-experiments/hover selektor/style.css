@@ -1,0 +1,24 @@
+.container {
+    display:flex;
+    background-color: antiquewhite;
+}
+
+.card img {
+    width:200px;
+    height:300px;
+    margin:10px;
+    object-fit: cover;
+    border-radius:10px;
+}
+
+.card {
+    transition: 0.5 ease;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.card:hover > :not(:hover) {
+    filter: blur(2px);
+    transform: scale(0.8);
+    opacity: 0.5;
+}
